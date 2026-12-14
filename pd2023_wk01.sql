@@ -1,4 +1,5 @@
-// Output 1: Total Values of Transactions by each bank
+-- Output 1: Total Values of Transactions by each bank
+
 SELECT
     SPLIT_PART(TRANSACTION_CODE, '-', 1) AS BANK
     ,SUM(VALUE)
@@ -6,7 +7,7 @@ FROM PD2023_WK01
 GROUP BY BANK;
 
 
-// Output 2: Total Values by Bank, Day of the Week and Type of Transaction
+-- Output 2: Total Values by Bank, Day of the Week and Type of Transaction
 
 SELECT 
     SPLIT_PART(TRANSACTION_CODE, '-', 1) AS BANK
@@ -20,7 +21,7 @@ FROM pd2023_wk01
 GROUP BY BANK, ONLINE_OR_IN_PERSON, TRANSACTION_DATE;
 
 
-// Output 3: Total Values by Bank and Customer Code
+-- Output 3: Total Values by Bank and Customer Code
 
 SELECT 
     SPLIT_PART(TRANSACTION_CODE, '-', 1) AS BANK
